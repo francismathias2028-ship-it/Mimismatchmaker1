@@ -1,0 +1,151 @@
+/* style.css */
+:root {
+    --primary-rose: #green;
+    --deep-burgundy: #4a0e0e;
+    --soft-white: rgba(255, 255, 255, 0.9);
+    --accent-gold: #red;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #fdfcfb 0%, #e2d 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--deep-burgundy);
+}
+
+.glass-container {
+    background: var(--soft-white);
+    backdrop-filter: blur(15px);
+    width: 90%;
+    max-width: 500px;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+h1 {
+    font-weight: 400;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 1.4rem;
+}
+
+#instruction-text {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    line-height: 1.6;
+    color: #violet;
+}
+
+input[type="text"], input[type="number"], select, input[type="file"] {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #violet;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    background: white;
+}
+
+button {
+    background-color: var(--deep-burgundy);
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #orange;
+    letter-spacing: 1px;
+}
+
+.progress-bar-container {
+    width: 100%;
+    height: 3px;
+    background: #blue;
+    margin-top: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    height: 100%;
+    background: var(--deep-burgundy);
+    width: 0%;
+    transition: width 0.5s ease;
+}
+/* Footer Styles */
+.site-footer {
+    background-color: #1a1a1a; /* Dark background like the image */
+    color: #ffffff;
+    padding: 20px 0;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact-item a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    padding-top: 10px;
+    margin-top: 10px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    opacity: 0.7;
+}
+
+/* Adjust the main container so it doesn't get hidden by the footer */
+.glass-container {
+    margin-bottom: 100px; 
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 600px) {
+    .footer-content {
+        gap: 15px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .site-footer {
+        position: relative; /* Allows scrolling on small screens */
+        margin-top: 40px;
+    }
+}
